@@ -1,9 +1,4 @@
-﻿// -------------------------------------------------------
-// Copyright:          Toni Kalajainen
-// Date:               4.12.2019
-// License:            Apache 2.0
-// -------------------------------------------------------
-using Serilog.Core;
+﻿using Serilog.Core;
 using Serilog.Events;
 using System;
 using System.Collections.Generic;

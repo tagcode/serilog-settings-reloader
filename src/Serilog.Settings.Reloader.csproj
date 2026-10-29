@@ -4,9 +4,6 @@
     <TargetFramework>netstandard2.0</TargetFramework>
     <RepositoryUrl>https://github.com/tagcode/serilog-settings-reloader</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
-    <Authors>Toni Kalajainen</Authors>
-    <Company>Avalanche Information Technology Oy</Company>
-    <Copyright>Toni Kalajainen</Copyright>
     <PackageLicenseFile>LICENSE</PackageLicenseFile>
     <Description>Feature to completely reload serilog settings. Also contains switchable ILogger implementation.</Description>
     <PackageTags>serilog serilog-settings serilog-settings-reloader</PackageTags>

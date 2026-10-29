@@ -1,9 +1,4 @@
-﻿// -------------------------------------------------------
-// Copyright:          Toni Kalajainen
-// Date:               4.12.2019
-// License:            Apache 2.0
-// -------------------------------------------------------
-using System;
+﻿using System;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Logging;
